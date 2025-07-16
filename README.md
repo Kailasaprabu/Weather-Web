@@ -8,7 +8,7 @@ A responsive and visually engaging weather forecast application built using **HT
 
 - 🔍 **City Search** – Search for any city in the world.
 - 🌤️ **Current Weather Info** – Temperature, weather conditions, humidity, and wind speed.
-- 📅 **3-Day Forecast** – Upcoming weather conditions at a glance.
+- 📅 **5-Day Forecast** – Upcoming weather conditions at a glance.
 - ⚠️ **Error Handling** – Custom 404 design for invalid or unrecognized cities.
 - 💻 **Responsive UI** – Works smoothly across devices.
 
