@@ -26,13 +26,13 @@ A responsive and visually engaging weather forecast application built using **HT
 ## 📸 Screenshots
 
 ### 1. Initial Search View
-![Isearch view](screenshorts/search-view.png)
+![Isearch view](https://github.com/Kailasaprabu/Weather-Web/blob/5de993e84f0ef95cf3c61520611d305863b7241b/Weather-Web/screenshorts/search-view.png)
 
 ### 2. Weather Data View
-![Weather](screenshorts/weather-data.png)
+![Weather](https://github.com/Kailasaprabu/Weather-Web/blob/5de993e84f0ef95cf3c61520611d305863b7241b/Weather-Web/screenshorts/weather-data.png)
 
 ### 3. 404 Error View
-![404](screenshorts/404-view.png)
+![404](https://github.com/Kailasaprabu/Weather-Web/blob/5de993e84f0ef95cf3c61520611d305863b7241b/Weather-Web/screenshorts/404-view.png)
 
 ---
 
